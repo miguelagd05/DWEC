@@ -9,5 +9,9 @@ const libros = [
 //========== Ejercicio ========== 
 
 libros.forEach(libro => {
-    console.log(`El libro ${libro.titulo} tiene ${libro.paginas} páginas.`)
+
+  console.log(`El libro ${libro.titulo} tiene ${libro.paginas} paginas`)
+
 })
+
+console.log(libros)

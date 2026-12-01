@@ -8,5 +8,8 @@ const libros = [
 
 //========== Ejercicio ========== 
 
-const totalPaginas = libros.reduce((total, libro) => total + libro.paginas, 0);
-console.log(totalPaginas);
+const totalPaginas = libros.reduce((total,libro) => {
+return total += libro.paginas
+},0)
+
+console.log(totalPaginas)

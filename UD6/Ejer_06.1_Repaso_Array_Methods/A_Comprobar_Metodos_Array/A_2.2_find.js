@@ -8,8 +8,8 @@ const libros = [
 
 //========== Ejercicio ========== 
 
-const libroBarato = libros.find(libros => 
-    libroBarato.precio <= 15.00
-);
+const libroBarato = libros.find(libro => {
+  return libro.precio <= 15
+})
 
-console.log(libroBarato);
+console.log(libroBarato)

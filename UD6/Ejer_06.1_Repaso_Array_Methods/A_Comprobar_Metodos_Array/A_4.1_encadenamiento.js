@@ -7,8 +7,8 @@ const libros = [
 ];
 
 //========== Ejercicio ========== 
+
 const resultadoCadena = libros.filter(libro => libro.paginas > 400)
-                            .map(libro => libro.titulo)
-                            .join(" | ");
-console.log(resultadoCadena);
-console.log(typeof resultadoCadena);
+.map(libro => libro.titulo).join(" | ")
+
+console.log(resultadoCadena)

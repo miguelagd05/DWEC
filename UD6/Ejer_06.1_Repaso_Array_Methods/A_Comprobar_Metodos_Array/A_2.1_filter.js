@@ -8,6 +8,8 @@ const libros = [
 
 //========== Ejercicio ========== 
 
-const librosDeFiccion = libros.filter(libro => libro.categoria === "Ficción");
+const librosDeFiccion = libros.filter(libro => {
+  return libro.categoria === "Ficción"
+})
 
-console.log(librosDeFiccion);
+console.log(librosDeFiccion)

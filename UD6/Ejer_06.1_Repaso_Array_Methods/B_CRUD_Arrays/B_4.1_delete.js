@@ -6,3 +6,11 @@ const tareas = [
 ];
 
 //========== Ejercicio ========== 
+
+const tareasRestantes = tareas.filter(tarea => {
+
+  return tarea.id != 2
+
+})
+
+console.log(tareasRestantes)

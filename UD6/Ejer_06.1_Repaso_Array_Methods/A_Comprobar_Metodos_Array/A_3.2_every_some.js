@@ -8,10 +8,11 @@ const libros = [
 
 //========== Ejercicio ========== 
 
-// Ejercicio 3.2: every()
-const todosSonLArgos = libros.every((libro) => libros.paginas > 200);
-console.log(todosSonLargos);
+const todosSonLargos = libros.every(libro => libro.paginas > 200
+)
 
-// Ejercicio 3.2: some()
-const algunEscaro = libros.some(libro => libro.precio > 28.00);
-console.log(algunoEsCaro);
+console.log(todosSonLargos)
+
+const algunoEsCaro = libros.some(libro => libro.precio > 28)
+
+console.log(algunoEsCaro)

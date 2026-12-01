@@ -8,11 +8,15 @@ const libros = [
 
 //========== Ejercicio ========== 
 
-const titulosYAutores = libros.map(libro => ({
+const titulosYAutores = libros.map(libro => {
+
+  return {
 
     titulo: libro.titulo,
     autor: libro.autor
 
-}));
+  }
 
-console.log(titulosYAutores);
+})
+
+console.log(titulosYAutores)
