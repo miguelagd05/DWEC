@@ -1,0 +1,105 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f1f5f0;
+    color: #333;
+}
+
+header {
+    background-color: #356b45;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #356b45;
+}
+
+button {
+    background-color: #438653;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #285d37;
+}
+
+input,
+select {
+    padding: 8px;
+    margin: 8px 5px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-width: 400px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #dcebdd;
+}
+
+.agotada {
+    background-color: #ffe0e0;
+}
+
+.destacada {
+    background-color: #fff1b8;
+    font-weight: bold;
+}
+
+#resultado {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#errores {
+    color: #c62828;
+}
+
+footer {
+    background-color: #356b45;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

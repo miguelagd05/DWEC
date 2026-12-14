@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivero - Gestión de plantas</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script type="module" src="main.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Gestión del vivero</h1>
+        <p>Administración del inventario de plantas</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Ejercicios 1-7: Consultas del inventario</h2>
+
+            <button id="btn-valor">1. Valor del almacén</button>
+            <button id="btn-media">2. Precio medio</button>
+            <button id="btn-cara">3. Planta más cara</button>
+
+            <div>
+                <label for="categoria-contar">Categoría:</label>
+                <select id="categoria-contar">
+                    <option>Interior</option>
+                    <option>Exterior</option>
+                    <option>Suculentas</option>
+                    <option>Aromáticas</option>
+                </select>
+                <button id="btn-contar">4. Contar categoría</button>
+            </div>
+
+            <button id="btn-agotadas">5. Plantas agotadas</button>
+            <button id="btn-ofertas">6. Plantas en oferta</button>
+
+            <div>
+                <label for="id-ficha">ID de planta:</label>
+                <input type="number" id="id-ficha">
+                <button id="btn-ficha">7. Mostrar ficha</button>
+            </div>
+
+            <p id="resultado"></p>
+            <ul id="lista"></ul>
+        </section>
+
+        <section>
+            <h2>Ejercicios 8-10: Buscar, filtrar y ordenar</h2>
+
+            <label for="buscador">Buscar por nombre:</label>
+            <input type="text" id="buscador" placeholder="Nombre de la planta">
+
+            <label for="filtro-categoria">Filtrar por categoría:</label>
+            <select id="filtro-categoria">
+                <option value="Todas">Todas</option>
+                <option value="Interior">Interior</option>
+                <option value="Exterior">Exterior</option>
+                <option value="Suculentas">Suculentas</option>
+                <option value="Aromáticas">Aromáticas</option>
+            </select>
+
+            <label for="orden">Ordenar:</label>
+            <select id="orden">
+                <option value="">Sin ordenar</option>
+                <option value="nombre">Nombre</option>
+                <option value="precio">Precio</option>
+                <option value="stock">Stock</option>
+            </select>
+        </section>
+
+        <section>
+            <h2>Ejercicios 11-12: Resumen y alta de plantas</h2>
+
+            <button id="btn-resumen">11. Generar resumen</button>
+
+            <form id="formulario">
+                <h3>12. Añadir una planta</h3>
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre">
+
+                <label for="categoria">Categoría:</label>
+                <select id="categoria">
+                    <option value="Interior">Interior</option>
+                    <option value="Exterior">Exterior</option>
+                    <option value="Suculentas">Suculentas</option>
+                    <option value="Aromáticas">Aromáticas</option>
+                </select>
+
+                <label for="precio">Precio:</label>
+                <input type="number" id="precio" step="0.01">
+
+                <label for="stock">Stock:</label>
+                <input type="number" id="stock">
+
+                <label>
+                    <input type="checkbox" id="oferta">
+                    En oferta
+                </label>
+
+                <button type="submit">Añadir planta</button>
+                <ul id="errores"></ul>
+            </form>
+        </section>
+
+        <section>
+            <h2>Ejercicios 13-16 y 19-22: Gestión de la tabla</h2>
+
+            <button id="btn-pintar">13. Pintar tabla</button>
+            <button id="btn-marcar">14. Marcar agotadas</button>
+            <button id="btn-insignias">15. Mostrar ofertas</button>
+            <button id="btn-ordenar-tabla">20. Ordenar por nombre</button>
+            <button id="btn-destacar">21. Destacar planta más cara</button>
+            <button id="btn-restaurar">22. Restaurar inventario</button>
+
+            <p>Para eliminar una planta o cambiar su oferta, utiliza los botones de cada fila.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                        <th>Oferta</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-plantas"></tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Ejercicios 17-18: Stock y descuentos</h2>
+
+            <label for="id-stock">ID de planta:</label>
+            <input type="number" id="id-stock">
+
+            <label for="cantidad">Cantidad:</label>
+            <input type="number" id="cantidad">
+
+            <button id="btn-vender">17. Vender</button>
+            <button id="btn-reponer">17. Reponer</button>
+
+            <hr>
+
+            <label for="categoria-descuento">Categoría:</label>
+            <select id="categoria-descuento">
+                <option value="Interior">Interior</option>
+                <option value="Exterior">Exterior</option>
+                <option value="Suculentas">Suculentas</option>
+                <option value="Aromáticas">Aromáticas</option>
+            </select>
+
+            <label for="porcentaje">Porcentaje de descuento:</label>
+            <input type="number" id="porcentaje" min="0" max="100">
+
+            <button id="btn-descuento">18. Aplicar descuento</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Práctica de JavaScript - Gestión de vivero</p>
+    </footer>
+
+</body>
+</html>

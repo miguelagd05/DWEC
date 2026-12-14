@@ -28,8 +28,7 @@ export const actualizarProducto = (productos, id, datosActualizados) => {
  * @returns {Object[]} Nueva lista de productos.
  */
 export const eliminarProducto = (productos, id) => {
-
-  return productos.filter(producto => producto.id !== id)
+    return productos.filter(producto => producto.id !== id);
 };
 
 /**
@@ -115,11 +114,15 @@ export const aplicarDescuento = (productos, categoria, descuento) => {
  */
 export const buscarPorNombre = (productos, nombre) => {
 
-  if (!nombre || nombre.trim()) {
-    return null;
+  const texto = nombre.trim().toLowerCase();
+
+  if (!texto) {
+    return [...productos];
   }
 
-  return productos.find(producto => producto.nombre.toLocaleLowerCase().includes(nombre.trim().toLocaleLowerCase()) || null);
+  return productos.filter(producto =>
+    producto.nombre.toLowerCase().includes(texto)
+  );
 
 };
 
@@ -174,7 +177,7 @@ export const ordenarProductos = (productos, campo, direccion = "asc") => {
 
   const copia = [...productos]
 
-  if (direccion.toLocaleLowerCase === "asc") {
+  if (direccion.toLocaleLowerCase() === "asc") {
 
     switch (campo.toLocaleLowerCase()) {
       case "nombre":
@@ -249,9 +252,13 @@ export const contarPorCategoria = (productos, categoria) => {
  * @param {Object[]} productos
  * @returns {number} Valor total del almacén.
  */
+
 export const calcularValorAlmacen = (productos) => {
 
-  return productos.reduce((total, producto), total + producto.precio * producto.stock, 0)
+  return productos.reduce(
+    (total, producto) => total + producto.precio * producto.stock,
+    0
+  );
 
 };
 
@@ -267,8 +274,10 @@ export const buscarProductoMasCaro = (productos) => {
     return null
   }
 
-  return productos.reduce((masCaro, producto), producto.precio > masCaro.precio ? producto : masCaro);
-
+  return productos.reduce(
+    (masCaro, producto) =>
+        producto.precio > masCaro.precio ? producto : masCaro
+);
 };
 
 /**
